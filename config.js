@@ -1086,7 +1086,7 @@ const CONFIG = {
     imagemAnimada: {
       enabled: true,
       type: "image",
-      src: "logo02.png",
+      src: "img/logo02.png",
       alt: "Imagem demonstrativa da campanha Jogos do Brasil",
       poster: "",
     },
@@ -1095,7 +1095,7 @@ const CONFIG = {
     imagemDemonstrativa: {
       enabled: true,
       type: "image",
-      src: "logo02.png",
+      src: "img/logo02.png",
       alt: "Imagem demonstrativa da campanha Jogos do Brasil",
       poster: "",
     },
